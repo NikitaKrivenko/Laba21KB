@@ -1,0 +1,10 @@
+4numpy==2.5.4
+pandas==3.0.6
+matplotlib==3.11.2
+requests==2.34.2
+colorama==0.4.6
+python-dateutil==2.9.0.post0
+tqdm
+pyfiglet
+emoji
+qrcode[pil]
